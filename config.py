@@ -39,11 +39,11 @@ class Paths:
     val_h5: Path = training_data_dir / "val_CHD.h5"
     checkpoint_pt: Path = models_dir / "chd_best.pt"
 
-    # DPWA 散射因子 (复用 NMM 项目中的 C / H 散射因子)
-    dpwa_dir: Path = root.parent / "params" / "DPWA"
+    # DPWA 散射因子 (C / H)
+    dpwa_dir: Path = root / "params" / "DPWA"
 
-    # 实验数据
-    exp_bootstrap_mat: Path = root.parent / "file_CHD_bootstrap.mat"
+    # 实验数据 (默认在项目根目录)
+    exp_bootstrap_mat: Path = root / "file_CHD_bootstrap.mat"
 
 
 PATHS = Paths()
